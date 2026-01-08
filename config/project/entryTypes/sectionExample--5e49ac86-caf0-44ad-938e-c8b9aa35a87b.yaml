@@ -1,0 +1,70 @@
+color: null
+description: null
+fieldLayouts:
+  a9a69923-1e7c-469a-bb63-4d300118293c:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2025-08-15T01:00:02+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: d937b29d-3df8-40a5-a1c7-d1fce6e556bc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-09-22T12:22:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 6db72566-2357-4cd1-9581-6f4e9829fa85 # Richtext Full
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 78dc9e1c-c9e4-4040-8860-54c180fc1df9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 281eb841-66f1-44e2-a439-c802ebbb77f4
+        userCondition: null
+handle: sectionExample
+hasTitleField: true
+icon: null
+name: 'Section: Example'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

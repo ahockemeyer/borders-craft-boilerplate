@@ -1,0 +1,32 @@
+columnSuffix: null
+handle: sections
+instructions: null
+name: Sections
+searchable: true
+settings:
+  createButtonLabel: 'New section'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 5e49ac86-caf0-44ad-938e-c8b9aa35a87b # Section: Example
+        -
+          - name
+          - Example
+        -
+          - group
+          - General
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

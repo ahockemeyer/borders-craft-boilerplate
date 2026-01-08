@@ -1,0 +1,13 @@
+@import "default/shadcn-base";
+@import "default/mixins";
+@import "default/fonts";
+@import "default/variables";
+@import "default/utilities";
+@import "default/base";
+
+@import "components/skip-link";
+@import "components/btn";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

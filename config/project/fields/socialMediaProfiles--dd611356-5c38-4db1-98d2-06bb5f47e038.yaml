@@ -1,0 +1,32 @@
+columnSuffix: null
+handle: socialMediaProfiles
+instructions: null
+name: 'Social Media Profiles'
+searchable: false
+settings:
+  createButtonLabel: 'New social media profile'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 8a0aa2b9-fa0d-4944-ac41-3464ef4be3d0 # Block: Social Media Profile
+        -
+          - name
+          - 'Social Media Profile'
+        -
+          - group
+          - General
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

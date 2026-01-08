@@ -1,0 +1,13 @@
+<footer class="footer bg-gray-900 py-8 text-center text-white">
+  <div class="page-container">
+    <div class="flex items-center justify-center gap-4">
+      <a href="{{ siteUrl }}" class="invert">
+        <img src="/images/logo.svg" width="218" height="40" alt="{{ siteName }}" fetchpriority="high" loading="lazy" />
+      </a>
+    </div>
+
+    <p class="mt-6 text-sm">
+      &copy; {{ now|date('Y') }} {{ siteName }} All rights reserved.
+    </p>
+  </div>
+</footer>

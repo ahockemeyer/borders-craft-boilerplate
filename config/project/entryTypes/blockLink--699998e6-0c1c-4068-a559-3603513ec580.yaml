@@ -1,0 +1,40 @@
+color: null
+description: null
+fieldLayouts:
+  c86e101a-0802-4494-ae72-6f8bb52978a9:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-15T01:12:40+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 2b9d01f7-cb67-438c-aaae-b0044d4adde8 # Link
+            handle: null
+            includeInCards: true
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: aec60983-8701-41f2-be2c-e6b7629318d5
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: e4897419-2f0b-4ee3-a682-620910cf4c95
+        userCondition: null
+handle: blockLink
+hasTitleField: false
+icon: null
+name: 'Block: Link'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

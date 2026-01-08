@@ -1,0 +1,25 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    name: 'Default Page'
+    uid: d1f2f03e-437b-4b90-8360-4f0245681531 # Site: Default Page
+handle: pages
+maxAuthors: 1
+name: Pages
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  8ef9625c-d53a-4ad5-a652-27dff2d99f80: # $PRIMARY_SITE_NAME
+    enabledByDefault: true
+    hasUrls: true
+    template: _/pages/defaultPage/entry
+    uriFormat: '{parent.uri}/{slug}'
+structure:
+  maxLevels: null
+  uid: 1a7d888d-b980-469c-b37d-d6338dda6fa5
+type: structure

@@ -1,0 +1,8 @@
+:root {
+  --container-width: 75rem;
+  --container-gutter: 1.5rem;
+
+  @screen lg {
+    --container-gutter: 3rem;
+  }
+}

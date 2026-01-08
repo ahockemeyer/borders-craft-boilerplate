@@ -1,0 +1,50 @@
+columnSuffix: null
+handle: pageType
+instructions: null
+name: 'Page Type'
+searchable: false
+settings:
+  customOptions: false
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - Page
+        -
+          - value
+          - page
+        -
+          - icon
+          - ''
+        -
+          - color
+          - ''
+        -
+          - default
+          - '1'
+    -
+      __assoc__:
+        -
+          - optgroup
+          - Listings
+    -
+      __assoc__:
+        -
+          - label
+          - 'News Listing'
+        -
+          - value
+          - newsListing
+        -
+          - icon
+          - ''
+        -
+          - color
+          - ''
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Dropdown

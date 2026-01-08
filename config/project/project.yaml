@@ -1,0 +1,192 @@
+dateModified: 1762137196
+elementSources:
+  craft\elements\Entry:
+    -
+      defaultSort:
+        - postDate
+        - desc
+      defaultViewMode: ''
+      disabled: false
+      key: '*'
+      tableAttributes:
+        - section
+        - postDate
+        - expiryDate
+        - link
+      type: native
+    -
+      heading: Site
+      key: 'heading:577ac726-5cd2-427d-b16f-7d06f016aea8'
+      type: heading
+    -
+      key: 'single:63bce35b-f4a8-4844-986c-66a7dc62766c' # Globals
+      type: native
+    -
+      defaultSort:
+        - structure
+        - asc
+      defaultViewMode: ''
+      disabled: false
+      key: 'section:0150bf84-877c-4245-ae85-e4f6513a9cf3' # Pages
+      tableAttributes:
+        - postDate
+        - link
+      type: native
+    -
+      heading: 'Content Feeds'
+      key: 'heading:e24ee0ba-634e-49d6-ae86-678fbd36f9f1'
+      type: heading
+    -
+      heading: Categories
+      key: 'heading:c64f7327-bc7b-4fbd-8192-4e681ea7eff1'
+      type: heading
+email:
+  fromEmail: $EMAIL_SYSTEM
+  fromName: $EMAIL_SENDER_NAME
+  replyToEmail: $EMAIL_REPLY_TO_ADDRESS
+  template: null
+  transportSettings:
+    host: $EMAIL_HOSTNAME
+    password: $EMAIL_PASSWORD
+    port: $EMAIL_PORT
+    useAuthentication: '1'
+    username: $EMAIL_USERNAME
+  transportType: craft\mail\transportadapters\Smtp
+fs:
+  uploads:
+    hasUrls: true
+    name: Uploads
+    settings:
+      configurationHandle: cloudflareR2
+    type: Dart\Library\Craft\FlysystemProvider\Filesystem\DartFlysystemStorage
+    url: $CLOUDFLARE_R2_BASIS_URL
+meta:
+  __names__:
+    0a471267-20ce-418a-943d-8b823c650dfc: 'Multiline Text' # Multiline Text
+    0b90a507-b15a-4f09-a324-4e36760a5e1c: Sections # Sections
+    0ef837b9-7116-4fa1-8202-5724c06276e5: 'Public Schema' # Public Schema
+    2b9d01f7-cb67-438c-aaae-b0044d4adde8: Link # Link
+    4b25b9f5-dfd5-4cc4-8153-345d66128677: Image # Image
+    4e41e53a-bf92-4e3d-8338-19e7b9b76640: Phone # Phone
+    5e49ac86-caf0-44ad-938e-c8b9aa35a87b: 'Section: Example' # Section: Example
+    6db72566-2357-4cd1-9581-6f4e9829fa85: 'Richtext Full' # Richtext Full
+    6dc7d4d7-6dad-4c2d-9d29-d25890426b6f: Text # Text
+    8a0aa2b9-fa0d-4944-ac41-3464ef4be3d0: 'Block: Social Media Profile' # Block: Social Media Profile
+    08a9352b-1180-4e2d-b03a-bfc1f07e7840: Minimal # Minimal
+    8ef9625c-d53a-4ad5-a652-27dff2d99f80: $PRIMARY_SITE_NAME # $PRIMARY_SITE_NAME
+    9acde157-9bdb-4cd9-89a9-253dafb109fb: 'Richtext Minimal' # Richtext Minimal
+    9ee7e4c8-1364-4401-969f-43889a40ce3a: Links # Links
+    30c9a1f4-528d-40e9-8592-a0ceabe11c2a: Uploads # Uploads
+    49b51e72-15d8-47db-a09e-e435d3851fad: Basic # Basic
+    63bce35b-f4a8-4844-986c-66a7dc62766c: Globals # Globals
+    72f52ac6-7d02-43c0-ae55-f75c30097393: 'Richtext Basic' # Richtext Basic
+    76ef8994-ba85-413f-b8af-8dcd02b23fc4: Simple # Simple
+    0150bf84-877c-4245-ae85-e4f6513a9cf3: Pages # Pages
+    517be152-fc44-4b48-9d08-387c6e9dbf5e: 'Page Type' # Page Type
+    699998e6-0c1c-4068-a559-3603513ec580: 'Block: Link' # Block: Link
+    64105422-8b2e-4fdf-bdfa-8d89dd74a396: Number # Number
+    67233809-e6a8-4df4-b8d6-948696b89437: Full # Full
+    a45c69b4-3a50-4a5a-b807-c5e5c1aeb3fc: Lightswitch # Lightswitch
+    abe6985e-a054-4f6d-bd2c-b95607993abc: SEO # SEO
+    adc0cf1e-8ec9-45fa-b213-d83288cc4a59: 'Lightswitch On' # Lightswitch On
+    b88ba107-6235-4c1c-90fb-892bd50ae009: Email # Email
+    baec4437-9576-4cbc-b557-3c4a5b12d8e6: 'Next JS' # Next JS
+    c2bd8d4b-b4de-4f0a-b1f8-2506329f15c1: 'Site: Globals' # Site: Globals
+    d1f2f03e-437b-4b90-8360-4f0245681531: 'Site: Default Page' # Site: Default Page
+    d18b3ef8-fd61-44d6-a0af-ab1458b73f36: 'Richtext Simple' # Richtext Simple
+    d723e866-2dc7-4632-8d9b-ce9111733de6: Images # Images
+    d54173a8-f1a5-4a2a-afa5-2d45d24dac8a: Default # Default
+    dd611356-5c38-4db1-98d2-06bb5f47e038: 'Social Media Profiles' # Social Media Profiles
+    e2553c79-8d2c-40a4-9196-fce2d4cbe0e8: 'Social Media Type' # Social Media Type
+    f4a8806e-d76d-4292-9abf-4a5e38ec60f4: URL # URL
+plugins:
+  blur-hash:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0.0
+  dart-flysystem-provider:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  expanded-singles:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+    settings:
+      expandSingles: true
+      redirectToEntry: true
+  matrix-extended:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.1.0
+  seomatic:
+    edition: standard
+    enabled: true
+    licenseKey: CVZE3UI4KS2VJN3UO5DBNZ8F
+    schemaVersion: 3.0.13
+    settings:
+      addHrefLang: true
+      addPaginatedHreflang: true
+      addXDefaultHrefLang: true
+      alwaysIncludeCanonicalUrls: false
+      cpTitlePrefix: '⚙ '
+      cspNonce: ''
+      cspScriptSrcPolicies:
+        -
+          __assoc__:
+            -
+              - policy
+              - "'self'"
+      devModeCpTitlePrefix: '🚧⚙ '
+      devModeTitlePrefix: '🚧 '
+      displayAnalysisSidebar: true
+      displayPreviewSidebar: true
+      enableDebugToolbarPanel: true
+      enableJsonLdEndpoint: false
+      enableMetaContainerEndpoint: false
+      enableSeoFileLinkEndpoint: false
+      environment: live
+      excludeNonCanonicalUrls: false
+      generatorEnabled: true
+      headersEnabled: true
+      includeHomepageInBreadcrumbs: true
+      lowercaseCanonicalUrl: true
+      manuallySetEnvironment: false
+      maxDescriptionLength: 155
+      maxTitleLength: 70
+      metaCacheDuration: 0
+      pluginName: SEOmatic
+      regenerateSitemapsAutomatically: true
+      renderEnabled: true
+      separatorChar: '|'
+      sidebarDisplayPreviewTypes:
+        - google
+        - twitter
+        - facebook
+      siteGroupsSeparate: true
+      siteUrlOverride: ''
+      sitemapsEnabled: true
+      socialMediaPreviewTarget: false
+      submitSitemaps: true
+      truncateDescriptionTags: true
+      truncateTitleTags: true
+      xDefaultSite: 0
+  vite:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  wordsmith:
+    edition: standard
+    enabled: true
+    schemaVersion: 0.0.0.0
+system:
+  edition: solo
+  live: true
+  name: $PRIMARY_SITE_NAME
+  retryDuration: null
+  schemaVersion: 5.8.0.3
+  timeZone: America/Indiana/Indianapolis

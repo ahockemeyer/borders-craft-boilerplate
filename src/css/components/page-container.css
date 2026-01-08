@@ -1,0 +1,32 @@
+:root {
+  --default-container-width: 75rem;
+  --default-container-gutter: 1.5rem;
+  --container-width: var(--default-container-width);
+  --container-gutter: var(--default-container-gutter);
+
+  @variant lg {
+    --default-container-gutter: 3rem;
+  }
+}
+
+.page-container {
+  --container-fluid: max(
+    (100vw - var(--container-width) - var(--scrollbar-width, 0rem)) / 2,
+    var(--container-gutter) * 1
+  );
+
+  margin-inline: auto;
+  width: min(var(--container-width), calc(100% - var(--container-gutter) * 2));
+}
+
+.page-container--default {
+  --container-width: var(--default-container-width);
+}
+
+.page-container--fluid {
+  --container-width: 100%;
+}
+
+.page-container--max {
+  --container-width: 120rem; /* 1920px */
+}

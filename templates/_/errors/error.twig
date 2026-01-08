@@ -1,0 +1,7 @@
+{% extends '_/parts/layouts/site' %}
+
+{% do seomatic.meta.seoTitle("Error #{statusCode}") %}
+
+{% block content %}
+  {% include '_/errors/modules/errorMessage' %}
+{% endblock %}

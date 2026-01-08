@@ -1,0 +1,8 @@
+{% extends '_/parts/layouts/base' %}
+
+{% block head %}
+  {# vite our app; pass `false` so that CSS is not async loaded #}
+  {{ craft.vite.script('src/js/app.js', false) }}
+
+  {% include '_/parts/partials/fonts' %}
+{% endblock %}

@@ -1,0 +1,93 @@
+.fui-i {
+  --fui-font: var(--font-primary);
+  --fui-color: currentColor;
+  --fui-error-color: var(--fui-alert-error-color);
+
+  --fui-field-gutter: 1.1rem;
+  --fui-row-gutter: 1rem;
+
+  --fui-alert-font-size: 0.875rem;
+  --fui-alert-padding: 0.75rem 1rem;
+  --fui-alert-line-height: 1.2;
+
+  --fui-label-color: currentColor;
+  --fui-label-error-color: currentColor;
+  --fui-label-font-size: 0.875rem;
+  --fui-label-font-weight: 500;
+  --fui-label-margin: 0.5rem;
+
+  --fui-instructions-color: currentColor;
+  --fui-instructions-font-size: 0.875rem;
+  --fui-instructions-font-weight: 400;
+  --fui-instructions-margin: 0.5rem;
+
+  --fui-input-color: var(--color-black);
+  --fui-input-font-size: var(--font-size-base);
+  --fui-input-font-weight: 400;
+  --fui-input-height: 2.125rem;
+  --fui-input-border-radius: 3px;
+  --fui-input-border-color: #707070;
+  --fui-input-border-width: 1px;
+  --fui-input-border-style: solid;
+  --fui-input-error-color: var(--fui-input-color);
+  --fui-input-error-border-color: var(--fui-input-border-color);
+  --fui-input-border: var(--fui-input-border-width) var(--fui-input-border-style) var(--fui-input-border-color);
+  --fui-input-border-color-focus: var(--fui-input-border-color);
+  --fui-input-box-shadow-focus: none;
+  --fui-input-error-box-shadow-focus: none;
+  --fui-input-background-color: transparent;
+  --fui-input-padding: 0rem 0.75rem;
+
+  --fui-required-color: var(--fui-label-error-color);
+
+  --fui-textarea-padding: 0.3rem 0.7rem;
+  --fui-textarea-height: 10.5rem;
+
+  --fui-btn-container-margin: 0;
+  --fui-btn-container-padding: 1.4rem 0 0 0;
+  --fui-focus-shadow: none;
+  --fui-focus-border-color: transparent;
+
+  text-align: left;
+
+  .fui-alert {
+    text-wrap: pretty;
+  }
+
+  .fui-row:not(.fui-row-empty):not(:last-child) {
+    margin-bottom: var(--fui-row-gutter);
+  }
+
+  .fui-input-container .iti {
+    display: block;
+  }
+
+  .fui-input {
+    height: var(--fui-input-height);
+    color: var(--fui-input-color);
+    font-weight: var(--fui-input-font-weight);
+    font-size: var(--fui-input-font-size);
+
+    &::placeholder {
+      color: inherit;
+    }
+
+    &:is(textarea) {
+      padding: var(--fui-textarea-padding);
+      height: var(--fui-textarea-height);
+      resize: none;
+    }
+  }
+
+  .fui-page-container > .fui-row:last-child .fui-field {
+    margin-bottom: 0;
+  }
+
+  .fui-instructions {
+    font-weight: var(--fui-instructions-font-weight);
+  }
+
+  .fui-submit {
+    /* Change class to .btn */
+  }
+}

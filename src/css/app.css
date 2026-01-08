@@ -1,0 +1,9 @@
+@layer properties, theme, base, components, utilities, vendor, overwrites;
+
+@import "./tailwind/_index.css";
+@import "./default/_index.css" layer(base);
+@import "./components/_index.css" layer(components);
+@import "./overwrites/_index.css";
+
+/* Global Vendors */
+/* @import "@splidejs/splide/css" layer(vendor); */

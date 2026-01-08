@@ -1,0 +1,23 @@
+{% set video = video ?? null %}
+{% set class = class ?? null %}
+{% set autoplay = autoplay ?? false %}
+{% set loop = loop ?? autoplay ?? false %}
+{% set muted = muted ?? autoplay ?? false %}
+{% set controls = controls ?? not (autoplay ?? true) %}
+
+{% if video and video.kind == 'video' %}
+  <video
+    {{
+    attr({
+      class: class,
+      autoplay: autoplay,
+      loop: loop,
+      muted: muted,
+      controls: controls,
+      preload: 'metadata'
+    })
+    }}
+  >
+    <source src="{{ video.getUrl() }}" type="{{ video.getMimeType() }}" />
+  </video>
+{% endif %}

@@ -1,0 +1,60 @@
+{% set flashes = craft.app.session.getAllFlashes() %}
+
+<!DOCTYPE html>
+<html lang="{{ currentSite.language }}" dir="{{ craft.app.i18n.getLocaleById(currentSite.id).getOrientation() }}">
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="origin-when-cross-origin" />
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+
+    <style>
+      @view-transition { navigation: auto; }
+    </style>
+
+    {% block head %}
+
+    {% endblock %}
+
+    {{ head() }}
+  </head>
+
+  <body class="page-{{ entry.type ?? 'default' }}">
+    {{ beginBody() }}
+
+    {% block beginBody %}
+
+    {% endblock %}
+
+    <div class="page-wrapper">
+      {% block header %}
+
+      {% endblock %}
+
+      <main id="main" class="main">
+        {% block content %}
+
+        {% endblock %}
+      </main>
+
+      {% block footer %}
+
+      {% endblock %}
+    </div>
+
+    {% if flashes|length %}
+      <script>
+        {% for key, message in flashes|filter(key => key in ['notice', 'error']) %}
+          console.log('{{ key }}:', '{{ message }}');
+        {% endfor %}
+      </script>
+    {% endif %}
+
+    {% block endBody %}
+
+    {% endblock %}
+
+    {{ endBody() }}
+  </body>
+</html>

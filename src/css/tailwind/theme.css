@@ -1,0 +1,43 @@
+@theme {
+  /* Breakpoints */
+  --breakpoint-3xs: 375px;
+  --breakpoint-2xs: 424px;
+  --breakpoint-xs: 480px;
+
+  /* Text */
+  --font-primary: "Arial", var(--font-sans);
+  --font-size-base: 1rem;
+  --leading-base: 1.22;
+  --leading-prose: 1.44;
+  --text-xs--line-height: inherit;
+  --text-sm--line-height: inherit;
+  --text-base--line-height: inherit;
+  --text-lg--line-height: inherit;
+  --text-2xl--line-height: inherit;
+  --text-3xl--line-height: inherit;
+  --text-4xl--line-height: inherit;
+  --text-5xl--line-height: 1;
+  --text-6xl--line-height: 1;
+  --text-7xl--line-height: 1;
+  --text-8xl--line-height: 1;
+  --text-9xl--line-height: 1;
+
+  /* Colors */
+  /* --color-blue-500: #aabbcc; */
+
+  /* Spacing */
+  --spacing-responsive: var(--_spacing-responsive);
+  --spacing-responsive-half: calc(var(--_spacing-responsive) / 2);
+
+  /* Miscellaneous */
+  --tw-duration: 300ms;
+  --default-transition-duration: 300ms;
+  --tw-ease: ease;
+}
+
+/* inline -> For non-relative css variables to the html element */
+@theme inline {
+  /* page-container related */
+  --spacing-gutter: var(--container-gutter);
+  --spacing-fluid: var(--container-fluid);
+}

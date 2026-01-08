@@ -1,0 +1,14 @@
+{% extends '_/parts/layouts/site' %}
+
+{% block content %}
+  <section class="py-24">
+    <div class="page-container text-center">
+      <h1 class="text-4xl font-bold">{{ entry.title }}</h1>
+    </div>
+  </section>
+
+  {% include '_/parts/components/sections' with {
+    entry: entry,
+    sections: entry.sections
+  } only %}
+{% endblock %}

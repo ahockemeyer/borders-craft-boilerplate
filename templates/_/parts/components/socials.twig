@@ -1,0 +1,81 @@
+{% set wrapperClass = wrapperClass ?? null %}
+{% set itemsWrapperClass = itemsWrapperClass ?? null %}
+{% set itemClass = itemClass ?? null %}
+{% set iconClass = iconClass ?? null %}
+{% set headline = headline ?? null %}
+{% set socials = globals.socialMediaProfiles.all() ?? [] %}
+
+{% set supportedSocials = [
+  'facebook',
+  'linkedin',
+  'x',
+  'threads',
+  'youtube',
+  'instagram',
+  'tiktok',
+  'wechat',
+  'whatsapp',
+  'snapchat',
+  'pinterest',
+  'telegram',
+  'email'
+] %}
+
+{% set socialCustomActionMap = {
+  email: 'Contact us via',
+  whatsapp: 'Contact us on',
+  wechat: 'Contact us on',
+  telegram: 'Contact us on'
+} %}
+
+{% set socials = socials|filter(item => item.socialMediaType.value in supportedSocials) %}
+
+{% set wrapperClass = cn('flex flex-wrap items-center gap-4', wrapperClass) %}
+{% set itemsWrapperClass = cn('flex flex-wrap gap-3', itemsWrapperClass) %}
+{% set type = type ?? 'primary' %}
+{% set itemClass =
+  cn(
+    'shrink-0 no-underline flex size-10 items-center justify-center rounded-full bg-current/10 transition-opacity hover:opacity-50',
+    itemClass
+  )
+%}
+{% set iconClass = cn('size-3.5', iconClass) %}
+
+{% if socials|length %}
+  <div class="{{ wrapperClass }}">
+    {% if headline %}
+      <div class="font-semibold">
+        {{ headline }}
+      </div>
+    {% endif %}
+
+    <ul class="{{ itemsWrapperClass }}">
+      {% for social in socials %}
+        {% set socialMediaType = social.socialMediaType.value %}
+        {% set href = socialMediaType != 'email' ? social.urlField.url : social.email.url %}
+        {% set text = socialCustomActionMap[socialMediaType] ?? 'Follow us on' %}
+        {% set title = text ~ ' ' ~ social.socialMediaType.label %}
+
+        <li>
+          <a
+            {{
+            attr({
+              href: href,
+              title: title,
+              target: socialMediaType != 'email' ? '_blank' : null,
+              rel: socialMediaType != 'email' ? 'noopener noreferrer' : null,
+              class: itemClass
+            })
+            }}
+          >
+            {{
+              svg('@webroot/icons/socials/' ~ socialMediaType ~ '.svg')|attr({
+                class: iconClass
+              })
+            }}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endif %}

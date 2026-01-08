@@ -1,0 +1,11 @@
+<section class="my-responsive">
+  <div class="page-container">
+    <h2 class="text-h2">{{ section.title }}</h2>
+
+    {% if section.richtextFull %}
+      <div class="prose mt-7">
+        {{ section.richtextFull }}
+      </div>
+    {% endif %}
+  </div>
+</section>

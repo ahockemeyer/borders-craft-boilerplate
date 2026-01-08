@@ -1,0 +1,11 @@
+isPublic: false
+name: 'Next JS'
+scope:
+  - 'sites.8ef9625c-d53a-4ad5-a652-27dff2d99f80:read' # $PRIMARY_SITE_NAME
+  - 'elements.drafts:read'
+  - 'elements.revisions:read'
+  - 'elements.inactive:read'
+  - 'volumes.30c9a1f4-528d-40e9-8592-a0ceabe11c2a:read' # Uploads
+  - 'seomatic.all:read'
+  - 'sections.63bce35b-f4a8-4844-986c-66a7dc62766c:read' # Globals
+  - 'sections.0150bf84-877c-4245-ae85-e4f6513a9cf3:read' # Pages

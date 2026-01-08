@@ -1,0 +1,71 @@
+.btn {
+  --text-color: currentColor;
+  --bg-color: transparent;
+  --border-color: transparent;
+  --text-color-hover: var(--text-color);
+  --bg-color-hover: var(--bg-color);
+  --border-color-hover: var(--border-color);
+
+  --border-width: 0px;
+  --_py: var(--py, 1rem);
+  --_px: var(--px, 1.5rem);
+  --_btn-gap: var(--btn-gap, 0.5em);
+
+  @apply transition-colors;
+
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--_btn-gap);
+  text-align: center;
+  font: normal 600 1.25rem / 1.22 var(--font-primary);
+  padding: calc(var(--_py) - var(--border-width) * 2) calc(var(--_px) - var(--border-width) * 2);
+  min-width: 13.75rem;
+  outline-offset: 0.25rem;
+  color: var(--text-color);
+  background: var(--bg-color);
+  border: var(--border-width) solid var(--border-color);
+
+  @variant hocus {
+    color: var(--text-color-hover);
+    background: var(--bg-color-hover);
+    border-color: var(--border-color-hover);
+  }
+
+  &:before,
+  &:after,
+  svg {
+    flex-shrink: 0;
+    height: 1em;
+    width: auto;
+  }
+
+  /* Styles */
+
+  /* &.btn--green-600 {
+    --text-color: var(--color-white);
+    --bg-color: var(--color-green-600);
+    --bg-color-hover: var(--color-green-500);
+  }
+
+  &.btn--border-white {
+    --border-width: 1px;
+
+    --text-color: var(--color-white);
+    --border-color: var(--color-white);
+    --text-color-hover: var(--color-green-700);
+    --bg-color-hover: var(--color-white);
+  }
+
+  &.btn--border-green-600 {
+    --border-width: 1px;
+
+    --text-color: var(--color-green-600);
+    --border-color: var(--color-green-600);
+    --text-color-hover: var(--color-white);
+    --bg-color-hover: var(--color-green-600);
+  } */
+}

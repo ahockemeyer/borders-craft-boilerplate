@@ -1,0 +1,16 @@
+a.skip-link {
+  position: fixed;
+  z-index: 999;
+  inset: 0 0 auto;
+  outline: none;
+  border: 2px dashed theme("colors.black");
+  background-color: theme("colors.white");
+  padding: 0.5em 1em;
+  color: theme("colors.black");
+  font-size: 1.2em;
+  text-align: center;
+
+  &:not(:focus-visible) {
+    @apply sr-only;
+  }
+}

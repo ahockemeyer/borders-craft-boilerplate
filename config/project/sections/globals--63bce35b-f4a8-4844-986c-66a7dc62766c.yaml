@@ -1,0 +1,22 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    name: Globals
+    uid: c2bd8d4b-b4de-4f0a-b1f8-2506329f15c1 # Site: Globals
+handle: globals
+maxAuthors: 1
+name: Globals
+previewTargets:
+  -
+    label: Homepage
+    refresh: '1'
+    urlFormat: /
+propagationMethod: all
+siteSettings:
+  8ef9625c-d53a-4ad5-a652-27dff2d99f80: # $PRIMARY_SITE_NAME
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+type: single

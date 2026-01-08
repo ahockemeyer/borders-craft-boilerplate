@@ -1,0 +1,21 @@
+{% set richtext = richtext ?? globals.errorGeneral ?? null %}
+{% set headline = headline ?? 'Error' %} {# Fallback #}
+{% set body = body ?? 'An unexpected error occurred.' %} {# Fallback #}
+
+<section class="py-responsive" data-center-section>
+  <div class="page-container">
+    <div class="prose text-center text-[1.25rem] text-balance lg:text-[1.5rem]">
+      {% if richtext %}
+        {{ richtext }}
+      {% else %}
+        <h1>{{ headline }}</h1>
+
+        {% if body %}
+          <p class="lead">
+            {{ body }}
+          </p>
+        {% endif %}
+      {% endif %}
+    </div>
+  </div>
+</section>

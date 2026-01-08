@@ -1,0 +1,6 @@
+{% for section in sections %}
+  {% include ['_/parts/sections/' ~ section.type, '_/parts/sections/_not-defined'] with {
+    entry: entry,
+    section: section
+  } only %}
+{% endfor %}

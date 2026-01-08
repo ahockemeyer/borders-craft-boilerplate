@@ -1,0 +1,59 @@
+.dialog-base {
+  --dialog-duration: 300ms; /* doesn't animate for some reason with --tw-duration */
+  --dialog-ease: ease;
+
+  padding: var(--container-gutter);
+  margin: 0;
+  background: none;
+  box-shadow: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  max-width: initial;
+  max-height: initial;
+  pointer-events: none;
+  display: none;
+  transition-property: display, overlay;
+  transition-behavior: allow-discrete;
+  transition-duration: var(--dialog-duration);
+  transition-timing-function: var(--dialog-ease);
+
+  &::backdrop {
+    background-color: --alpha(var(--color-white) / 70%);
+    cursor: zoom-out;
+  }
+
+  & > section {
+    width: min(100%, 30rem);
+    margin: auto;
+  }
+
+  /* Closing styles */
+  &::backdrop,
+  & > section {
+    opacity: 0;
+    transition: opacity var(--dialog-duration) var(--dialog-ease);
+  }
+
+  /* Opening styles */
+  &[open] {
+    display: flex;
+    pointer-events: auto;
+
+    &,
+    &::backdrop,
+    & > section {
+      opacity: 1;
+    }
+  }
+
+  /* Before open styles - because of display: none (needs to be last) */
+  @starting-style {
+    &[open],
+    &[open]::backdrop,
+    &[open] > section {
+      opacity: 0;
+    }
+  }
+}

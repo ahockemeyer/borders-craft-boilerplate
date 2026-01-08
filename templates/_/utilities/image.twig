@@ -1,0 +1,48 @@
+{% set image = image ?? null %}
+{% set width = width ?? null %}
+{% set height = height ?? null %}
+{% set class = class ?? null %}
+{% set alt = alt ?? null %}
+{% set caption = caption ?? null %}
+{% set lazy = lazy ?? true %}
+{% set blur = blur ?? true %}
+{% set mode = mode ?? 'crop' %}
+{% set captionClass = captionClass ?? 'text-sm' %}
+
+{% if image and image.kind == 'image' %}
+  {% do image.setTransform({
+    width: width,
+    height: height,
+    mode: mode
+  }) %}
+
+  {% set srcUrl = image.getUrl() %}
+  {% set blurUrl = lazy and blur and image.extension != 'svg'
+    ? blurhash(image)
+    : null
+  %}
+
+  {% if caption %}
+    <figure>
+  {% endif %}
+
+    <img {{
+      attr({
+        class: cn(['lazyload', class]),
+        src: blurUrl ?? srcUrl,
+        'data-src': blurUrl ? srcUrl : null,
+        alt: alt ?? image.title,
+        width: image.width,
+        height: image.height,
+        loading: lazy ? 'lazy' : null,
+        'data-sizes': 'auto'
+      })
+      }} />
+
+  {% if caption %}
+      <figcaption class="{{ captionClass }}">
+        {{ caption|nl2br }}
+      </figcaption>
+    </figure>
+  {% endif %}
+{% endif %}

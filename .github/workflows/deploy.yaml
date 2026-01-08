@@ -1,0 +1,99 @@
+name: Deploy to Server
+
+on:
+  push:
+    branches:
+      - deploy
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: ${{ (github.ref == 'refs/heads/main') && 'production' || 'staging' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - name: Cache node_modules
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+
+      - name: Install and build front-end assets
+        run: |
+          yarn install
+          yarn build
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Cache vendor
+        uses: actions/cache@v4
+        with:
+          path: vendor
+          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-composer-
+
+      - name: Install Composer dependencies
+        run: |
+          composer install --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Set up SSH key
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_KEY }}" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+          ssh-keyscan -p ${{ vars.SERVER_PORT }} -H ${{ vars.SERVER_HOST }} >> ~/.ssh/known_hosts
+        env:
+          SERVER_HOST: ${{ vars.SERVER_HOST }}
+
+      - name: Backup database via SSH
+        run: |
+          ssh -p ${{ vars.SERVER_PORT }} ${{ vars.SERVER_USER }}@${{ vars.SERVER_HOST }} << EOF
+            cd ${{ vars.SERVER_DIR }}
+            if [ -f craft ]; then
+              ${{ vars.PHP_CLI }} craft db/backup --zip
+            else
+              echo "Craft CMS not found, skipping backup."
+            fi
+          EOF
+
+      - name: Sync files to remote server with rsync
+        run: |
+          rsync -avz --delete -e "ssh -p ${{ vars.SERVER_PORT }}" \
+            --exclude='/storage/backups' \
+            --exclude='/storage/composer-backups' \
+            --exclude='/storage/config-deltas' \
+            --exclude='/storage/logs' \
+            --exclude='/storage/runtime' \
+            --exclude='.env' \
+            --exclude='/node_modules' \
+            --exclude='/public/cpresources' \
+            --exclude='/public/uploads' \
+            --exclude='/public/wp-content' \
+            --exclude='/.git' \
+            ./ ${{ vars.SERVER_USER }}@${{ vars.SERVER_HOST }}:${{ vars.SERVER_DIR }}
+        env:
+          SERVER_USER: ${{ vars.SERVER_USER }}
+          SERVER_HOST: ${{ vars.SERVER_HOST }}
+          SERVER_DIR: ${{ vars.SERVER_DIR }}
+
+      - name: Execute Craft CMS commands via SSH
+        run: |
+          ssh -p ${{ vars.SERVER_PORT }} ${{ vars.SERVER_USER }}@${{ vars.SERVER_HOST }} << EOF
+            cd ${{ vars.SERVER_DIR }}
+            ${{ vars.PHP_CLI }} craft migrate/all
+            ${{ vars.PHP_CLI }} craft project-config/apply
+            ${{ vars.PHP_CLI }} craft clear-caches/data
+          EOF

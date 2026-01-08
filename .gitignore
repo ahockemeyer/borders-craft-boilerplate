@@ -1,0 +1,29 @@
+# CRAFT ENVIRONMENT
+.env
+
+# COMPOSER
+/vendor
+
+# CRAFT STORAGE
+!/storage/
+/storage/*
+!/storage/rebrand/
+
+# PUBLIC
+/public/cpresources
+/public/dist
+/public/cache
+/public/uploads
+
+# BUILD FILES
+/node_modules
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
+
+# MISC FILES
+.cache
+.DS_Store
+/.history
+/.idea

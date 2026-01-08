@@ -1,0 +1,23 @@
+@layer utilities {
+  .ml-gutter {
+    margin-left: calc(var(--container-gutter) * -1);
+  }
+
+  .mr-gutter {
+    margin-right: calc(var(--container-gutter) * -1);
+  }
+
+  .ml-fluid {
+    margin-left: min(
+      (100vw - var(--container-width)) / -2,
+      var(--container-gutter) * -1
+    );
+  }
+
+  .mr-fluid {
+    margin-right: min(
+      (100vw - var(--container-width)) / -2,
+      var(--container-gutter) * -1
+    );
+  }
+}

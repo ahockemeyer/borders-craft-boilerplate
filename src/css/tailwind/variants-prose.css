@@ -1,0 +1,187 @@
+/* Custom variants for the conversion of @tailwindcss/typography (prose.css) */
+
+@custom-variant within-prose {
+  .prose :where(&) {
+    @slot;
+  }
+}
+
+@custom-variant prose-headings {
+  &.prose :where(h1, h2, h3, h4, h5, h6, th) {
+    @slot;
+  }
+}
+
+@custom-variant prose-lead {
+  &.prose :where([class~="lead"]) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h1 {
+  &.prose :where(h1) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h2 {
+  &.prose :where(h2) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h3 {
+  &.prose :where(h3) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h4 {
+  &.prose :where(h4) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h5 {
+  &.prose :where(h5) {
+    @slot;
+  }
+}
+
+@custom-variant prose-h6 {
+  &.prose :where(h6) {
+    @slot;
+  }
+}
+
+@custom-variant prose-p {
+  &.prose :where(p) {
+    @slot;
+  }
+}
+
+@custom-variant prose-a {
+  &.prose :where(a) {
+    @slot;
+  }
+}
+
+@custom-variant prose-blockquote {
+  &.prose :where(blockquote) {
+    @slot;
+  }
+}
+
+@custom-variant prose-figure {
+  &.prose :where(figure) {
+    @slot;
+  }
+}
+
+@custom-variant prose-figcaption {
+  &.prose :where(figcaption) {
+    @slot;
+  }
+}
+
+@custom-variant prose-strong {
+  &.prose :where(strong) {
+    @slot;
+  }
+}
+
+@custom-variant prose-em {
+  &.prose :where(em) {
+    @slot;
+  }
+}
+
+@custom-variant prose-kbd {
+  &.prose :where(kbd) {
+    @slot;
+  }
+}
+
+@custom-variant prose-code {
+  &.prose :where(code) {
+    @slot;
+  }
+}
+
+@custom-variant prose-pre {
+  &.prose :where(pre) {
+    @slot;
+  }
+}
+
+@custom-variant prose-ol {
+  &.prose :where(ol) {
+    @slot;
+  }
+}
+
+@custom-variant prose-ul {
+  &.prose :where(ul) {
+    @slot;
+  }
+}
+
+@custom-variant prose-li {
+  &.prose :where(li) {
+    @slot;
+  }
+}
+
+@custom-variant prose-table {
+  &.prose :where(table) {
+    @slot;
+  }
+}
+
+@custom-variant prose-thead {
+  &.prose :where(thead) {
+    @slot;
+  }
+}
+
+@custom-variant prose-tr {
+  &.prose :where(tr) {
+    @slot;
+  }
+}
+
+@custom-variant prose-th {
+  &.prose :where(th) {
+    @slot;
+  }
+}
+
+@custom-variant prose-td {
+  &.prose :where(td) {
+    @slot;
+  }
+}
+
+@custom-variant prose-img {
+  &.prose :where(img) {
+    @slot;
+  }
+}
+
+@custom-variant prose-video {
+  &.prose :where(video) {
+    @slot;
+  }
+}
+
+@custom-variant prose-iframe {
+  &.prose :where(iframe) {
+    @slot;
+  }
+}
+
+@custom-variant prose-hr {
+  &.prose :where(hr) {
+    @slot;
+  }
+}

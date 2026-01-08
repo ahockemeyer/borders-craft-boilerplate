@@ -1,0 +1,114 @@
+color: null
+description: null
+fieldLayouts:
+  9d491b9a-f976-43e8-9d2c-9a19bb4ee7ce:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-15T01:56:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: dd611356-5c38-4db1-98d2-06bb5f47e038 # Social Media Profiles
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2b1a494d-935b-4a22-a734-7a216480f24a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: bf7c2b50-0c15-4182-8e2a-bbaef528a8c3
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-15T01:49:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d18b3ef8-fd61-44d6-a0af-ab1458b73f36 # Richtext Simple
+            handle: errorGeneral
+            includeInCards: false
+            instructions: 'Used as fallback for all types of errors'
+            label: 'General Error'
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7e023d26-44b1-4fa6-af26-0529ec1bad0e
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-15T01:49:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d18b3ef8-fd61-44d6-a0af-ab1458b73f36 # Richtext Simple
+            handle: errorOffline
+            includeInCards: false
+            instructions: 'Displayed when status is set as offline'
+            label: 'Offline Error'
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 15937f65-9803-42a5-bf1b-670adf288a80
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-15T01:49:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d18b3ef8-fd61-44d6-a0af-ab1458b73f36 # Richtext Simple
+            handle: error404
+            includeInCards: false
+            instructions: 'Displayed when a page cannot be found'
+            label: '404 Page'
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fd44a8ba-cb8e-422c-9866-e0f4c3e7b8ee
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-08-15T01:49:58+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: d18b3ef8-fd61-44d6-a0af-ab1458b73f36 # Richtext Simple
+            handle: error500
+            includeInCards: false
+            instructions: 'Displayed on server errors'
+            label: '500 Page'
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0ec8244e-32f9-41fd-a25c-c7eecbd88793
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Error Pages'
+        uid: 414686a1-b80e-4a48-9e3b-1d055d820f92
+        userCondition: null
+handle: siteGlobals
+hasTitleField: false
+icon: null
+name: 'Site: Globals'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

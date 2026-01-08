@@ -1,0 +1,20 @@
+{
+  "plugins": ["@zackad/prettier-plugin-twig", "prettier-plugin-tailwindcss"],
+  "twigMultiTags": [
+    "nav,endnav",
+    "switch,case,default,endswitch",
+    "ifchildren,endifchildren",
+    "cache,endcache",
+    "js,endjs"
+  ],
+  "twigSingleQuote": true,
+  "tailwindStylesheet": "./src/css/app.css",
+  "tailwindFunctions": ["clsx", "cn", "cva", "tw"],
+  "arrowParens": "always",
+  "printWidth": 120,
+  "singleQuote": false,
+  "jsxSingleQuote": false,
+  "semi": true,
+  "trailingComma": "all",
+  "tabWidth": 2
+}

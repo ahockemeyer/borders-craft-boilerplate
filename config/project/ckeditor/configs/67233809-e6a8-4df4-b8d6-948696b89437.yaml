@@ -1,0 +1,43 @@
+headingLevels:
+  - 1
+  - 2
+  - 3
+  - 4
+name: Full
+options:
+  alignment:
+    options:
+      - left
+      - center
+      - right
+  image:
+    toolbar:
+      - 'imageStyle:alignLeft'
+      - 'imageStyle:alignCenter'
+      - 'imageStyle:alignRight'
+      - toggleImageCaption
+      - imageTextAlternative
+  link:
+    decorators:
+      openInNewTab:
+        attributes:
+          rel: 'noopener noreferrer'
+          target: _blank
+        label: 'Open in a new tab'
+        mode: manual
+toolbar:
+  - heading
+  - '|'
+  - bold
+  - italic
+  - link
+  - fontColor
+  - alignment
+  - bulletedList
+  - numberedList
+  - blockQuote
+  - '|'
+  - insertTable
+  - insertImage
+  - mediaEmbed
+  - horizontalLine

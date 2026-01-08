@@ -1,0 +1,9 @@
+.htmx-request {
+  .s-loading {
+    display: inline-block;
+  }
+
+  .s-default {
+    display: none;
+  }
+}

@@ -1,0 +1,98 @@
+color: null
+description: null
+fieldLayouts:
+  6994a174-ee74-4550-932f-f2b73533a086:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-08-15T01:17:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: e2553c79-8d2c-40a4-9196-fce2d4cbe0e8 # Social Media Type
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e8da6d8d-7565-4a64-a0d3-2b59921165f2
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: '2025-08-15T01:17:44+00:00'
+            editCondition: null
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: e2553c79-8d2c-40a4-9196-fce2d4cbe0e8 # Social Media Type
+                  layoutElementUid: e8da6d8d-7565-4a64-a0d3-2b59921165f2
+                  operator: ni
+                  uid: 9f021e81-8996-480d-90fe-59d614e8113d
+                  values:
+                    - email
+              elementType: craft\elements\Entry
+              fieldContext: global
+            fieldUid: f4a8806e-d76d-4292-9abf-4a5e38ec60f4 # URL
+            handle: null
+            includeInCards: true
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c589c816-9a69-4366-a08b-ad39da2c6026
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: '2025-08-15T01:17:44+00:00'
+            editCondition: null
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: e2553c79-8d2c-40a4-9196-fce2d4cbe0e8 # Social Media Type
+                  layoutElementUid: e8da6d8d-7565-4a64-a0d3-2b59921165f2
+                  operator: in
+                  uid: 48b33aea-1973-4043-ac9e-a4b3ca6e37bb
+                  values:
+                    - email
+              elementType: craft\elements\Entry
+              fieldContext: global
+            fieldUid: b88ba107-6235-4c1c-90fb-892bd50ae009 # Email
+            handle: null
+            includeInCards: true
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 056409fe-746c-46a8-9a9b-83c05ae13dae
+            userCondition: null
+            warning: null
+            width: 50
+        name: Content
+        uid: a76bdf59-22d9-4834-999f-92d6097feedf
+        userCondition: null
+handle: blockSocialMediaProfile
+hasTitleField: false
+icon: null
+name: 'Block: Social Media Profile'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: '{socialMediaType}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

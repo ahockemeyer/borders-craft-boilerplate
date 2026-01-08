@@ -1,0 +1,12 @@
+{
+  // Hide the twig site src assets from search
+  // "search.exclude": {
+  //   "/tailwind.config.js": true,
+  //   "/src/**": true
+  // }
+
+  // Hide the headless site src assets from search
+  "search.exclude": {
+    "/next-app/*": true
+  }
+}

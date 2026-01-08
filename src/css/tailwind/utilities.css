@@ -1,0 +1,152 @@
+/* Typography */
+
+@utility text-h1 {
+  font: normal 700 2.25rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+@utility text-h2 {
+  font: normal 700 2rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+@utility text-h3 {
+  font: normal 700 1.75rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+@utility text-h4 {
+  font: normal 700 1.5rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+@utility text-h5 {
+  font: normal 700 1.25rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+@utility text-h6 {
+  font: normal 700 1.125rem / 1.22 var(--font-primary);
+  text-wrap: pretty;
+}
+
+/* Accordion */
+
+@utility accordion-base {
+  width: 100%;
+  display: grid;
+  grid-template-rows: 0fr;
+  pointer-events: none;
+  will-change: grid-template-rows;
+  transition-property: grid-template-rows;
+  transition-duration: 0.5s;
+}
+
+@utility accordion-base-opened {
+  grid-template-rows: 1fr;
+  pointer-events: auto;
+
+  & > [class*="accordion-inner-base"] {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* accordion within accordion tabbing fix */
+  [data-accordion-element]:not([data-opened]) & [class*="accordion-inner-base"] {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@utility accordion-inner-base {
+  min-height: 0px;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition-property: opacity, visibility;
+  transition-duration: 0.5s;
+}
+
+@utility accordion-button-base {
+  cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+  display: block;
+  margin-left: auto;
+
+  &:before,
+  &:after {
+    @apply -translate-1/2 transition-transform;
+
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 1px;
+    background-color: currentColor;
+  }
+
+  &:after {
+    @apply rotate-90;
+  }
+}
+
+@utility accordion-button-base-opened {
+  &:before,
+  &:after {
+    @apply -rotate-180;
+  }
+}
+
+/* Animations */
+
+@utility link-animation {
+  @apply transition-[background-size] will-change-[background-size];
+
+  text-decoration: none !important;
+  background-image: linear-gradient(var(--link-animation-color), var(--link-animation-color));
+  background-repeat: no-repeat;
+  background-position: 0% 100%;
+  background-size: 0% var(--link-animation-height);
+
+  :where(&) {
+    --link-animation-color: currentColor;
+    --link-animation-height: 1px;
+  }
+}
+
+@utility link-animation-start {
+  background-size: 0% var(--link-animation-height);
+}
+
+@utility link-animation-finish {
+  background-size: 100% var(--link-animation-height);
+}
+
+/* Miscellaneous */
+
+@utility mask-cover-full {
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center center;
+}
+
+@utility mask-icon {
+  flex-shrink: 0;
+  background: currentColor;
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center center;
+}
+
+@utility image-cover {
+  &:is(img) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

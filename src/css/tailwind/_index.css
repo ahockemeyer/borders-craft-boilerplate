@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none); /* source() -> tailwind v4 scans the given directory automatically */
+
+@source "../../js";
+@source "../../../templates";
+@source "../../../modules";
+
+@import "./theme.css";
+@import "./plugins.css";
+@import "./variants.css";
+@import "./variants-prose.css";
+@import "./utilities.css";
+@import "./utilities-forms.css";

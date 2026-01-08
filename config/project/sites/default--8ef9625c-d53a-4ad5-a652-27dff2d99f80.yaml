@@ -1,0 +1,9 @@
+baseUrl: $PRIMARY_SITE_URL
+enabled: true
+handle: default
+hasUrls: true
+language: en-US
+name: $PRIMARY_SITE_NAME
+primary: true
+siteGroup: d54173a8-f1a5-4a2a-afa5-2d45d24dac8a # Default
+sortOrder: 2

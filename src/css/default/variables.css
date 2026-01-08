@@ -1,0 +1,7 @@
+:root {
+  --_spacing-responsive: 3rem;
+
+  @variant lg {
+    --_spacing-responsive: 5rem;
+  }
+}

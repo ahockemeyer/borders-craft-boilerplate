@@ -1,0 +1,46 @@
+html {
+  --scroll-offset: 2rem;
+
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--scroll-offset, 0rem) + var(--header-height, 0rem));
+}
+
+body {
+  @apply antialiased;
+
+  min-width: 320px;
+  color: var(--color-black);
+  font: normal 400 var(--font-size-base) / var(--leading-base) var(--font-primary);
+
+  &.scroll-lock {
+    overflow: hidden;
+  }
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh; /* Fallback  */
+  min-height: 100dvh;
+  overflow-x: clip;
+
+  > * {
+    width: 100%;
+  }
+}
+
+.main {
+  flex-grow: 1;
+  width: 100%;
+
+  &:has(section[data-center-section]:only-child) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    section[data-center-section] {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{% set preloadedFonts = [] %} {# [craft.vite.asset('src/fonts/Montserrat-Regular.woff2')] #}
+
+{% if not craft.vite.devServerRunning() %}
+  {% for font in preloadedFonts %}
+    {% if font is not empty %}
+      <link rel="preload" href="{{ font }}" as="font" crossorigin="anonymous" />
+    {% endif %}
+  {% endfor %}
+{% endif %}

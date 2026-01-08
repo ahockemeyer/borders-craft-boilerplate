@@ -1,0 +1,18 @@
+{% extends '_/parts/layouts/base' %}
+
+{% block head %}
+  {% include '_/parts/partials/fonts' %}
+
+  {# vite our app; pass `false` so that CSS is not async loaded #}
+  {{ craft.vite.script('src/js/app.js', false) }}
+{% endblock %}
+
+{% block header %}
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  {% include '_/parts/partials/header' %}
+{% endblock %}
+
+{% block footer %}
+  {% include '_/parts/partials/footer' %}
+{% endblock %}
